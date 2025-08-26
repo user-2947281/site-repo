@@ -1,0 +1,454 @@
+/* Stile di base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Stile per la navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border-bottom: solid 1px rgb(167, 167, 167);
+    padding: 10px 20px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-container #to-home{
+    display: flex;
+}
+
+.logo {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Menu di navigazione (Desktop) */
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-right: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #1db954; /* Colore verde quando si passa sopra il link */
+}
+
+/* Pulsante Sign In */
+.signin-btn {
+    background-color: #1db954; /* Colore verde */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.signin-btn:hover {
+    background-color: #1a8e42; /* Colore verde più scuro al passaggio del mouse */
+}
+
+/* Hamburger Menu */
+.hamburger-menu {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hamburger-menu .bar {
+    width: 30px;
+    height: 4px;
+    background-color: #333;
+}
+
+/* Menu Desktop (Mostra solo su desktop) */
+.desktop-menu {
+    display: flex;
+}
+
+.desktop-signin {
+    margin-left: 20px; /* Distanza dal menù */
+}
+
+/* Menu Mobile (Mostra solo su mobile) */
+.mobile-menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: #333;
+    padding: 10px;
+}
+
+.mobile-menu.active {
+    display: flex;
+}
+
+.mobile-menu li {
+    margin-bottom: 15px;
+}
+
+/* Rendi visibile l'hamburger menu su mobile */
+.hamburger-menu {
+    display: none;
+}
+
+/* Container principale */
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.container-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Stile per la lista delle destinazioni */
+.destinations-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.destinations-list li {
+    font-size: 18px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    color: #333;
+    cursor: pointer;
+}
+
+.destinations-list li:hover {
+    color:#1a8e42;
+}
+
+
+/* Barra di ricerca */
+.search-container {
+    text-align: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border-radius: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 5px 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.search-icon {
+    font-size: 20px;
+    color: #888;
+    margin-right: 10px;
+}
+
+.search-input {
+    width: 70%;
+    padding: 8px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+}
+
+.search-btn {
+    background-color: #1db954; /* Colore verde */
+    color: white;
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: #1a8e42; /* Colore verde più scuro */
+}
+
+.articles-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 20px auto;  /* Aggiunto 'auto' per centrare il contenitore */
+    max-width: 1200px;
+    justify-items: center;  /* Centra orizzontalmente le carte */
+    align-items: start;     /* Centra verticalmente le carte, inizia dalla parte superiore */
+}
+
+.article-link, #to-home {
+    text-decoration: none; /* Rimuove la sottolineatura dai link */
+    color: inherit; /* Usa il colore del testo del genitore */
+}
+
+.article-link:hover, #to-home {
+    opacity: 0.8; /* Aggiunge un effetto di opacità al passaggio del mouse */
+}
+
+.content-article{
+    padding: 30px;
+}
+
+/* Carta articolo */
+.article-card {
+    background-color: white;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+
+.article-card:hover {
+    transform: scale(1.01);
+    cursor: pointer;
+}
+
+.article-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.article-title {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Rating (faccine verdi) */
+.ratings {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 10px;
+}
+
+.star {
+    color: #1db954; /* Verde */
+}
+
+/* Posizione (icona spillo) */
+.location {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.pin {
+    margin-right: 5px;
+}
+
+/* Tags */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* Spazio tra i tag */
+    font-size: 14px;
+    color: #333; /* Colore del testo dei tag */
+}
+
+/* Stile per ogni tag */
+.tags .tag {
+    color: #1db954; /* Colore verde per i tag */
+    font-weight: bold;
+}
+
+/* Aggiungi la virgola tra i tag */
+.tags .tag:not(:last-child)::after {
+    content: ',';
+}
+
+/* Stili generali per il footer */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 20px;
+    font-size: 14px;
+    margin-top: 100px;
+}
+
+/* Contenitore principale del footer */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Ogni sezione del footer */
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Titolo di ciascuna sezione del footer - modifica il colore in verde */
+.footer-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #1db954; /* Colore verde */
+}
+
+/* Rimuovi i pallini dai link della lista nel footer */
+.footer ul {
+    list-style: none; /* Rimuove i pallini */
+    padding: 0;
+}
+
+.footer a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #1db954; /* Colore verde al passaggio del mouse */
+}
+
+/* Social media icone */
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.social-icon {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.social-icon:hover {
+    color: #1db954;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+/* Media Queries per la versione mobile */
+@media (max-width: 1024px) {
+    .articles-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Media Queries per la versione Mobile */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .footer-bottom {
+        font-size: 14px;
+    }
+
+    /* Rimuovi i pallini dal footer su mobile */
+    .footer ul {
+        padding-left: 0; /* Assicura che non ci siano rientri nel mobile */
+    }
+    .article-image {
+        height: 150px; /* Adjust the height for mobile */
+    }
+    .articles-container {
+        grid-template-columns: 1fr;
+    }
+    .nav-menu a {
+        color: white;
+    }
+    .desktop-signin{
+        display: none;
+    }
+    /* Navbar su mobile: logo a sinistra e hamburger menu a destra */
+    .navbar {
+        flex-direction: row; /* Imposta la navbar in riga su mobile */
+        justify-content: space-between; /* Separare il logo e l'hamburger menu */
+        padding: 10px 15px;
+    }
+
+    /* Nascondi il menu desktop su mobile */
+    .desktop-menu {
+        display: none;
+    }
+
+    /* Mostra il menu mobile su mobile */
+    .mobile-menu {
+        display: none;
+    }
+
+    /* Posiziona il pulsante Sign In al centro nella versione mobile */
+    .signin-btn {
+        width: 100%; /* Fai in modo che il pulsante Sign In occupi l'intera larghezza */
+        margin-top: 10px;
+    }
+
+    /* Mostra l'hamburger menu su mobile */
+    .hamburger-menu {
+        display: flex;
+    }
+
+    /* Allinea il logo a sinistra e l'hamburger a destra */
+    .logo-container {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start; /* Allinea a sinistra */
+    }
+
+    .hamburger-menu {
+        display: flex;
+        justify-content: flex-end; /* Allinea a destra */
+    }
+}

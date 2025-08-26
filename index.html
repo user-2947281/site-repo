@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cageadvisor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <!-- Logo -->
+        <div class="logo-container">
+            <a href="index.html" id="to-home">
+                <img src="logo-cageadvisor.png" alt="Logo CageAdvisor" class="logo">
+                <span class="logo-text">Cageadvisor</span>
+            </a>
+        </div>
+    
+        <!-- Hamburger Menu per Mobile -->
+        <div class="hamburger-menu" id="hamburger-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    
+        <!-- Desktop Menu -->
+        <ul class="nav-menu desktop-menu" id="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ancora.html">Hot Spots</a></li>
+            <li><a href="ancora.html">Community</a></li>
+        </ul>
+    
+        <!-- Pulsante Sign In su Desktop -->
+        <a href="ancora.html"><button class="signin-btn desktop-signin">SIGN IN</button></a>
+    
+        <!-- Mobile Menu (incluso il pulsante Sign In) -->
+        <ul class="nav-menu mobile-menu" id="nav-menu-mobile">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ancora.html">Hot Spots</a></li>
+            <li><a href="ancora.html">Community</a></li>
+            <li><a href="ancora.html"><button class="signin-btn">SIGN IN</button></a></li>
+        </ul>
+    </nav>
+    
+
+    <div class="container">
+        <!-- Titolo del container -->
+        <h2 class="container-title">Where to ?</h2>
+
+        <!-- Lista di destinazioni -->
+        <ul class="destinations-list">
+            <li id="destination-bari">Bari</li>
+            <li id="destination-potenza">Potenza</li>
+            <li id="destination-nisida">Nisida</li>
+            <li id="destination-all">Tutti</li>
+        </ul>
+
+        <!-- Barra di ricerca -->
+        <div class="search-container">
+            <div class="search-bar">
+                <span class="search-icon">&#128269;</span> <!-- Icona lente -->
+                <input type="text" placeholder="Cerca..." class="search-input">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="articles-container">
+        <!-- Carta articolo 1 -->
+        <a href="articolo-bari.html" class="article-link" id="article-bari">
+            <div class="article-card">
+                <img src="https://statics.cedscdn.it/photos/MED_HIGH/20/42/7952042_22214508_carcere_minorile_bari.jpg" alt="Hotel" class="article-image">
+                <h3 class="article-title">Istituto Penale Minorile di Bari</h3>
+                <div class="ratings">
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9734;</span>
+                </div>
+                <div class="location">
+                    <span class="pin">&#128204;</span> Bari
+                </div>
+                <div class="tags">
+                    <span class="tag">Spa</span>
+                    <span class="tag">Wi-Fi</span>
+                    <span class="tag">Family Friendly</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- Carta articolo 2 -->
+        <a href="articolo-potenza.html" class="article-link" id="article-potenza">
+            <div class="article-card">
+                <img src="https://www.poliziapenitenziaria.it/wp-content/uploads/2022/12/Carcere-minorile-di-Potenza.png" alt="Hotel" class="article-image">
+                <h3 class="article-title">Istituto Penale Minorile di Potenza</h3>
+                <div class="ratings">
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9734;</span>
+                </div>
+                <div class="location">
+                    <span class="pin">&#128204;</span> Potenza
+                </div>
+                <div class="tags">
+                    <span class="tag">Breakfast</span>
+                    <span class="tag">Parking</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- Carta articolo 3 -->
+        <a href="articolo-nisida.html" class="article-link" id="article-nisida">
+            <div class="article-card">
+                <img src="https://www.busmania.it/wp-content/uploads/2021/11/nisida.jpg" alt="Hotel" class="article-image">
+                <h3 class="article-title">Carcere Minorile di Nisida</h3>
+                <div class="ratings">
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                    <span class="star">&#9733;</span>
+                </div>
+                <div class="location">
+                    <span class="pin">&#128204;</span> Nisida
+                </div>
+                <div class="tags">
+                    <span class="tag">Sea View</span>
+                    <span class="tag">Luxury</span>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4 class="footer-title">Cageadvisor</h4>
+                <p>Trova i migliori hotel e alloggi per la tua prossima avventura.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-title">Navigazione</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#hotspots">Hot Spots</a></li>
+                    <li><a href="#community">Community</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4 class="footer-title">Contatti</h4>
+                <p>Email: <a href="mailto:info@cageadvisor.com">info@cageadvisor.com</a></p>
+                <p>Telefono: <a href="tel:+1234567890">+123 456 7890</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-title">Seguici</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">Facebook</a>
+                    <a href="#" class="social-icon">Instagram</a>
+                    <a href="#" class="social-icon">Twitter</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Cageadvisor. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
